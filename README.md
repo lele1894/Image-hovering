@@ -18,7 +18,7 @@
 
 ## 配置文件
 
-程序会自动生成 `config.json` 文件，可修改以下配置：
+程序会自动生成 [config.json](./config.json) 文件，可修改以下配置：
 
 ```json
 {
@@ -56,3 +56,30 @@ start.bat
 5. 截图后图片会显示在原始坐标位置
 6. 点击并拖拽图片到任意位置
 7. 右键托盘图标选择退出程序
+
+## 打包为EXE
+
+可以使用提供的 [build.bat](./build.bat) 文件将程序打包为独立的exe文件：
+
+```bash
+build.bat
+```
+
+## 系统要求
+
+- Windows 7 或更高版本
+- Python 3.6 或更高版本
+- 以下Python库：
+  - mss
+  - Pillow
+  - keyboard
+  - pyautogui
+  - pystray
+
+## 作者
+
+lele1894 - [GitHub](https://github.com/lele1894)
+
+## 许可证
+
+此项目采用 MIT 许可证 - 查看 [LICENSE](./LICENSE) 文件了解详情
